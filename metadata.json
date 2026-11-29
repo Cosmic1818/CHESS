@@ -1,0 +1,6 @@
+{
+  "name": "Grandmaster Mentor",
+  "description": "Mobile-first chess coaching and grandmaster analysis studio with local Stockfish WASM, Lichess cloud eval & Syzygy tablebases, blunder intervention, and progressive hints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

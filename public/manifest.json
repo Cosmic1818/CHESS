@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Grandmaster Mentor",
+  "short_name": "GM Mentor",
+  "description": "Mobile-first chess coaching and grandmaster analysis powered by local Stockfish 19 WASM, Lichess cloud eval, Syzygy tablebases, and blunder intervention.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#141311",
+  "background_color": "#141311",
+  "categories": ["games", "education"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

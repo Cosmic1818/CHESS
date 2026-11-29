@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#181613"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="6"/>
+  <!-- Subtle chessboard corners -->
+  <rect x="64" y="64" width="64" height="64" rx="8" fill="#C89B3C" fill-opacity="0.12"/>
+  <rect x="384" y="384" width="64" height="64" rx="8" fill="#C89B3C" fill-opacity="0.12"/>
+  <!-- Grandmaster Crown & Knight emblem -->
+  <path d="M168 380H344V352C344 338 332 328 318 328H194C180 328 168 338 168 352V380Z" fill="#C89B3C"/>
+  <path d="M188 328C194 282 214 252 246 232C228 230 206 238 188 248C176 254 162 248 160 234C158 216 172 190 198 166C204 148 214 134 230 124L236 146C260 144 286 154 306 174C334 202 342 254 328 328H188Z" fill="#F4EFE6"/>
+  <circle cx="232" cy="184" r="10" fill="#181613"/>
+  <path d="M152 406H360" stroke="#C89B3C" stroke-width="14" stroke-linecap="round"/>
+</svg>
